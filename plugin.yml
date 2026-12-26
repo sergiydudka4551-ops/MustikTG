@@ -1,0 +1,5 @@
+name: MustikTelegram
+version: '1.0'
+main: me.mustik.telegram.MustikTelegram
+api-version: '1.21.11'
+depend: [MustikDonate]
